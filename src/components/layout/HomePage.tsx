@@ -29,7 +29,7 @@ const HomePage = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="section-padding">
+      <section className="section-padding relative">
         <div className="container-padding">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -38,7 +38,7 @@ const HomePage = () => {
               transition={{ duration: 0.8 }}
             >
               <h1 className="heading-xl text-foreground mb-6">
-                Full-Stack Developer
+                AI Operations Engineer
                 <span className="block bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
                   Crafting Digital Solutions
                 </span>
@@ -59,7 +59,7 @@ const HomePage = () => {
             </motion.div>
           </div>
 
-          {/* Artistic Avatar Section - Below Title */}
+          {/* Artistic Avatar - Top Right on large screens, centered on mobile */}
           <motion.div
             initial={{ opacity: 0, scale: 0.8, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -69,11 +69,11 @@ const HomePage = () => {
               type: "spring",
               stiffness: 120
             }}
-            className="flex justify-center my-16"
+            className="flex justify-center my-16 lg:my-0 lg:absolute lg:top-8 lg:right-8 z-10"
           >
             <div className="relative">
-              {/* Coder-style Avatar - Smaller Size */}
-              <div className="relative w-24 h-32">
+              {/* Coder-style Avatar */}
+              <div className="relative w-32 h-40 sm:w-40 sm:h-52 lg:w-64 lg:h-80 xl:w-72 xl:h-96">
                 {/* Terminal glow */}
                 <motion.div
                   animate={{
